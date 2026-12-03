@@ -1,6 +1,6 @@
 # Inventory management dashboard
 
-A dashboard that explores how a pharmacy store manages its inventory and relationship with its providers.
+A dashboard that explores how a pharmacy store manages its inventory and the relationship with its providers.
 The dataset is forged and completely artificial, but coherent.
 
 ---
