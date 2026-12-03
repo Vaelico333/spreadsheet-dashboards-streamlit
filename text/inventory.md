@@ -118,7 +118,7 @@ Sometimes, a business needs to let go of a provider, if it's not performing as e
 
 **Observations**:  
 
-#### Conclussions and recommendations
+#### Conclusions and recommendations
 
 
 My **recommendations**:

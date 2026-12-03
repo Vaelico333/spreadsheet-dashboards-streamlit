@@ -151,7 +151,7 @@ This dataset contemplates three periods:
 **Observations**:  
 The differences between the periods of the day are minimal, with *afternoon* listeners having the lowest proportion of Premium subscriptions.
 
-#### Conclussions and recommendations
+#### Conclusions and recommendations
 
 I identified **three areas** where the proportion of Premium subscribers is relatively **low**:
 
